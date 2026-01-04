@@ -2,6 +2,8 @@ Welcome to the DataAlchemy wiki!
 
 DataAlchemy is a multi-agents AI system that could convert enterprise internal data, like documents, emails, meeting memo, jira, confluence pages, DBs, Backup Data, to reliable knowledge assistant through rough data cleaner (spark), fine clean, RAG, LoRA, and finalist.
 
+This project is tailor-made for laptops with AMD AI Max+395 CPUs. Because this CPU architecture is relatively new, ROCm cannot perfectly support all its features. Furthermore, the developers are committed to a Windows + WSL development environment. Therefore, this project has become cross-platform, with GPU computing-related components running on Windows and other components, such as Spark, S3, and Redis, running on Kubernetes. The developers strive to create a pluggable and scalable system to meet the needs of true enterprise-level applications.
+
 Currently, the personal preview release is ready.
 
 # Architecutre
